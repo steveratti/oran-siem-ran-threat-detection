@@ -1,0 +1,144 @@
+[columns] serving: 'L3 serving SINR'; neighbour SINR columns: 8 ['L3 neigh SINR 1', 'L3 neigh SINR 2', 'L3 neigh SINR 3']...
+[units check] serving SINR median 8.8, range -32.1..73.4; best neighbour median 20.0, range -17.2..73.4 (both must be dB)
+
+=== low-SINR serving reports that still had a usable neighbour (>= gamma) ===
+            n_low  n_low_goodnb  share_goodnb_%  nb_missing
+scen power                                                 
+gnb3 0        189           189           100.0         0.0
+     40      9436          8149            86.4         0.0
+     50     23618         16117            68.2         0.0
+     60     39884         19823            49.7         0.0
+gnb5 0        413           413           100.0         0.0
+     40     13282         11969            90.1         0.0
+     50     38018         29362            77.2         0.0
+     60     66320         34947            52.7         0.0
+
+=== [gnb3] k = 1 s ===
+  R0: N = 11 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 23/25 [ 74.0, 99.0]%  median 11 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 2 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    ctrl+1 UE serving -25 dB alarms  1/25 [  0.1, 20.4]%
+    ctrl+1 UE all links -25 dB alarms  1/25 [  0.1, 20.4]%
+    ctrl+1 UE serving outage alarms  3/25 [  2.5, 31.2]%
+    ctrl+1 UE full outage    alarms  3/25 [  2.5, 31.2]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R1: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 25/25 [ 86.3,100.0]%  median 4 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms 14/25 [ 34.9, 75.6]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms 25/25 [ 86.3,100.0]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R2: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 15/25 [ 38.7, 78.9]%  median 14 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms  0/25 [  0.0, 13.7]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+
+=== [gnb3] k = 3 s ===
+  R0: N = 6 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 21/25 [ 63.9, 95.5]%  median 24 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 4 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    ctrl+1 UE serving -25 dB alarms 10/25 [ 21.1, 61.3]%
+    ctrl+1 UE all links -25 dB alarms 10/25 [ 21.1, 61.3]%
+    ctrl+1 UE serving outage alarms 25/25 [ 86.3,100.0]%
+    ctrl+1 UE full outage    alarms 25/25 [ 86.3,100.0]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R1: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 18/25 [ 50.6, 87.9]%  median 12 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 4 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  8/25 [ 14.9, 53.5]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms 25/25 [ 86.3,100.0]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R2: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms  4/25 [  4.5, 36.1]%  median 15 s
+    50 dBm                   alarms 20/25 [ 59.3, 93.2]%  median 12 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms  0/25 [  0.0, 13.7]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+
+=== [gnb5] k = 1 s ===
+  R0: N = 11 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 25/25 [ 86.3,100.0]%  median 4 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 2 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    ctrl+1 UE serving -25 dB alarms  4/25 [  4.5, 36.1]%
+    ctrl+1 UE all links -25 dB alarms  4/25 [  4.5, 36.1]%
+    ctrl+1 UE serving outage alarms  7/25 [ 12.1, 49.4]%
+    ctrl+1 UE full outage    alarms  7/25 [ 12.1, 49.4]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R1: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms 15/25 [ 38.7, 78.9]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms 25/25 [ 86.3,100.0]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R2: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 16/25 [ 42.5, 82.0]%  median 18 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 2 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 1 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms  0/25 [  0.0, 13.7]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+
+=== [gnb5] k = 3 s ===
+  R0: N = 11 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 19/25 [ 54.9, 90.6]%  median 14 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 4 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE serving outage alarms  2/25 [  1.0, 26.0]%
+    ctrl+1 UE full outage    alarms  2/25 [  1.0, 26.0]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R1: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms 16/25 [ 42.5, 82.0]%  median 17 s
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  5/25 [  6.8, 40.7]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms 25/25 [ 86.3,100.0]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+  R2: N = 1 (fitted on 5 jammer-free tuning runs)
+    control                  alarms  0/25 [  0.0, 13.7]%
+    40 dBm                   alarms  0/25 [  0.0, 13.7]%
+    50 dBm                   alarms 25/25 [ 86.3,100.0]%  median 12 s
+    60 dBm                   alarms 25/25 [ 86.3,100.0]%  median 3 s
+    ctrl+1 UE serving -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE all links -25 dB alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE serving outage alarms  0/25 [  0.0, 13.7]%
+    ctrl+1 UE full outage    alarms  0/25 [  0.0, 13.7]%
+    ctrl+2 UEs full outage   alarms 25/25 [ 86.3,100.0]%
+
+written jam_multilink_runs.csv

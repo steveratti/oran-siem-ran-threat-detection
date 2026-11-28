@@ -19,7 +19,7 @@ This repository contains everything needed to reproduce the simulated scenarios 
 | D | Ten static IoT devices: 0.5 Mb/s downlink flood towards two of them; uplink botnet pilot | 15 + 15 paired controls (seeds 1-5 / 6-15), 30 s | `scenario_d` | `data/scenarioD_splunk.csv.gz`, `data/iot_assets.csv` |
 | HEC | Three triage runs replayed through the HEC at the 50 ms reporting rate | seeds 6-8 | `hec_latency` | `analysis/hec_replay.py` |
 | E | RAN-IT correlation: RAN events + core-network flow records (PGW/SGi), IMSI-IP binding, asset list, allow-list. Conditions: no attack, 10 Mb/s flood, 50 dBm jammer, both, UDP port scan (60 s); IoT control, IoT botnet + IoT flood (30 s). Flood source / botnet target: external host 2.0.0.2 | 7 conditions x 15 seeds (1-5 / 6-15) | `xcorr_ran` (both event types, `source=xcorr_ran.csv` / `xcorr_it.csv`) | `data/xcorr_ran.csv.gz`, `data/xcorr_it.csv.gz`, `data/xcorr_*.csv`, `data/known_services.csv` |
-| E live | 21 test runs of Scenario E (seeds 6-8) streamed concurrently in real time: RAN reports at their 50 ms instants, flow records at the end of their 1 s bin | seeds 6-8 | `xcorr_ran` (`source=live_ran` / `live_it`) | `analysis/xcorr_live_replay.py` |
+| E replay | 21 logged test runs of Scenario E (seeds 6-8) replayed concurrently through the HEC in real time: RAN reports at their 50 ms instants, flow records at the end of their 1 s bin | seeds 6-8 | `xcorr_ran` (`source=live_ran` / `live_it`) | `analysis/xcorr_live_replay.py` |
 
 Evaluation protocol: thresholds are fitted only on attack-free (or jammer-free) runs of seeds 1-5;
 all reported results use the held-out seeds. Attack and control runs with the same seed share every random draw.
@@ -27,6 +27,7 @@ all reported results use the held-out seeds. Attack and control runs with the sa
 ## Repository layout
 
 ```
+xapp/         live pipeline: KPIMON xApp (C, FlexRIC), Agent/Forwarder (live mode), campaign script
 simulation/   ns-3 scenario files (ns-O-RAN, mmwave-LENA-oran, ns-3.42) and the run script
 analysis/     conversion of the E2 KPM logs to Splunk events, and offline re-implementations of every SPL result
 spl/          the SPL searches used in Splunk
@@ -154,3 +155,27 @@ For the raw simulation data, please cite the Zenodo record:
   doi       = {10.5281/zenodo.24322073}
 }
 ```
+
+## Revision (November 2026): new experiments and analyses
+
+| What (reviewer comment) | Code | Data / output |
+|---|---|---|
+| Live RIC-to-SIEM campaign (R1.1, AE): KPIMON xApp subscribed over E2 (E2SM-KPM, report style 4, 50 ms) to a running ns-O-RAN network on FlexRIC; the Agent/Forwarder tails the xApp log and posts to the HEC every 50 ms; 5 runs flood + jammer (seeds 6-10) and 3 controls (seeds 6-8), 30 s | `xapp/` (`siem_live_run.sh full`) | `data/live/*_kpimon.csv.gz` (KPIMON logs), SPL in `spl/revision_live_and_multilink.spl` |
+| Multi-link jamming rules R0/R1/R2, non-malicious low SINR (blockage, outage, coverage hole), second jammer position (R1.4) | `analysis/jam_multilink_eval.py <jammer runs>` | `data/revision/jam_multilink_output.txt`, `data/revision/jam_detect_output.txt` |
+| Attribution robustness: missing / stale (delayed) IMSI-IP bindings, split floods, flood from a trusted address, policies P0/P1 (R1.2, R2.5) | `analysis/xcorr_robust.py` (run next to the unzipped `data/xcorr_*.csv`) | `data/revision/xcorr_robust_output.txt` |
+| Raw reports vs 1 s aggregates vs alerts: volume and equivalence of the alarms (R2.4) | `analysis/forwarding_options.py` | printed |
+| Figures of the revision (live campaign, multi-link rules) | `analysis/make_revision_figures.py` (usage in its header) | - |
+
+### Live campaign
+Requirements: FlexRIC (`~/flexric`, built, with its `xapp_kpm_moni` example), ns-O-RAN with `scenario_anomaly_ue`, Splunk with a HEC token
+allowed to write to index `siem_live`. The xApp is built outside the FlexRIC tree with the compiler and link flags of FlexRIC's own KPM monitor
+example (`xapp/build_siem_kpimon.py`); nothing of FlexRIC is modified.
+
+```
+export HEC_TOKEN=<your token>  HEC_URL=https://<splunk host>:8088   # HEC_INDEX defaults to siem_live
+bash xapp/siem_live_run.sh pilot    # one 12 s run, forwarder in dry-run (no Splunk needed)
+bash xapp/siem_live_run.sh full     # the 8 runs of the paper
+```
+In live mode the KPM header carries wall-clock time; the forwarder rebuilds the simulation time from the number of indications of each
+type (every E2 node sends its DU, CU-UP and CU-CP indications once per 50 ms) and maps the AMF UE NGAP ID back to the IMSI.
+With `--local-rules` it also evaluates the flood and jamming rules itself (RIC-side alerts, `source=ric_local_alert`).

@@ -1,0 +1,46 @@
+            runs  serv_med  low_med  low_min  low_max
+scen power                                           
+gnb3 0        30    5990.0      2.0        0       61
+     40       30    5990.0    244.0       80     1103
+     50       30    5391.0    782.0      292     1290
+     60       30    4792.0   1184.0      633     2207
+gnb5 0        30    8985.0      6.5        0       98
+     40       30    8985.0    456.0      103      869
+     50       30    7787.0   1287.5      588     2089
+     60       30    5990.0   2018.5     1235     3297
+
+[gnb3] k = 1 s: N_al = 11 (fitted on 5 jammer-free tuning runs)
+  control (false alarm)  alarms 0/25 [0.0, 13.7]%
+  40 dBm                 alarms 23/25 [74.0, 99.0]%  time-to-detect median 11 s, max 52 s
+  50 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 2 s, max 14 s
+  60 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 1 s, max 10 s
+
+[gnb3] k = 3 s: N_al = 6 (fitted on 5 jammer-free tuning runs)
+  control (false alarm)  alarms 0/25 [0.0, 13.7]%
+  40 dBm                 alarms 21/25 [63.9, 95.5]%  time-to-detect median 24 s, max 56 s
+  50 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 4 s, max 14 s
+  60 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 3 s, max 9 s
+
+[gnb3] k = 10 s: N_al = 1 (fitted on 5 jammer-free tuning runs)
+  control (false alarm)  alarms 0/25 [0.0, 13.7]%
+  40 dBm                 alarms 17/25 [46.5, 85.1]%  time-to-detect median 30 s, max 54 s
+  50 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 10 s, max 16 s
+  60 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 10 s, max 10 s
+
+[gnb5] k = 1 s: N_al = 11 (fitted on 5 jammer-free tuning runs)
+  control (false alarm)  alarms 0/25 [0.0, 13.7]%
+  40 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 4 s, max 35 s
+  50 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 2 s, max 6 s
+  60 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 1 s, max 2 s
+
+[gnb5] k = 3 s: N_al = 11 (fitted on 5 jammer-free tuning runs)
+  control (false alarm)  alarms 0/25 [0.0, 13.7]%
+  40 dBm                 alarms 19/25 [54.9, 90.6]%  time-to-detect median 14 s, max 52 s
+  50 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 4 s, max 15 s
+  60 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 3 s, max 6 s
+
+[gnb5] k = 10 s: N_al = 1 (fitted on 5 jammer-free tuning runs)
+  control (false alarm)  alarms 0/25 [0.0, 13.7]%
+  40 dBm                 alarms 23/25 [74.0, 99.0]%  time-to-detect median 12 s, max 57 s
+  50 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 10 s, max 12 s
+  60 dBm                 alarms 25/25 [86.3, 100.0]%  time-to-detect median 10 s, max 10 s
