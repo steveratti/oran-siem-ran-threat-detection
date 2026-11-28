@@ -1,0 +1,46 @@
+`comment("Revision (OJCOMS, Nov 2026). Live campaign index: siem_live, source=kpimon_live (telemetry) and source=ric_local_alert (RIC-side alerts).")`
+
+`comment("1. Completeness and per-stage delays per live run")`
+index=siem_live source=kpimon_live run=live_*
+| eval fwd_ms=(sent-t_arr)*1000, idx_s=_indextime-sent
+| stats count as events dc(ue_id) as ues median(e2_ms) as e2_med perc95(e2_ms) as e2_p95 median(fwd_ms) as fwd_med perc95(fwd_ms) as fwd_p95 median(idx_s) as idx_med_s perc95(idx_s) as idx_p95_s by run
+
+`comment("2. Flood rule in the SIEM vs RIC-side alerts (theta 4812.16 kb/s, k=3, flood from 10 s)")`
+index=siem_live source=kpimon_live run=live_* pdcp_thr_kbps=*
+| eval w=floor(t_ms/1000)
+| stats avg(pdcp_thr_kbps) as thr max(_indextime) as ready by run ue_id w
+| sort 0 run ue_id w
+| eval hi=if(thr>4812.16,1,0)
+| streamstats window=3 sum(hi) as nhi by run ue_id
+| where nhi=3 AND w>=12
+| stats min(w) as siem_w min(ready) as siem_ready by run ue_id
+| join type=outer run ue_id [search index=siem_live source=ric_local_alert rule=flood | rename w_alarm as ric_w sent as ric_sent | fields run ue_id ric_w ric_sent]
+| eval gap_s=round(siem_ready-ric_sent,2)
+| table run ue_id ric_w siem_w gap_s
+
+`comment("3. Jamming rule in the SIEM vs RIC-side alerts (gamma -12 dB, N_al 11, k=3)")`
+index=siem_live source=kpimon_live run=live_* metric_type=serving
+| eval w=floor(t_ms/1000), low=if(sinr_db<-12,1,0)
+| stats sum(low) as nlow max(_indextime) as ready by run w
+| sort 0 run w
+| eval hit=if(nlow>=11,1,0)
+| streamstats window=3 sum(hit) as nh by run
+| where nh=3
+| stats min(w) as siem_w min(ready) as siem_ready by run
+| join type=outer run [search index=siem_live source=ric_local_alert rule=jamming | rename w_alarm as ric_w sent as ric_sent | fields run ric_w ric_sent]
+| eval gap_s=round(siem_ready-ric_sent,2)
+| table run ric_w siem_w gap_s
+
+`comment("4. Volume: telemetry vs alerts")`
+index=siem_live run=live_*
+| eval bytes=len(_raw)
+| stats count as events sum(bytes) as bytes by source run
+
+`comment("5. Multi-link jamming rules R1/R2 on Scenario B (paper Listing 3); R0 = serving reports < gamma only")`
+index="scenario_b" seed>=6
+| eval s=if(metric_type="serving", sinr_db, null()), nb=if(metric_type="neighbor", sinr_db, null())
+| stats max(s) as s max(nb) as nb_best by run ue_id t_ms
+| where s<-12 AND (isnull(nb_best) OR nb_best<-12)
+| eval w=floor(t_ms/1000)
+| stats count as n_nolink dc(ue_id) as n_ue by run w
+| where n_ue>=2
