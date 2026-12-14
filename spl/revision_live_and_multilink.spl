@@ -44,3 +44,16 @@ index="scenario_b" seed>=6
 | eval w=floor(t_ms/1000)
 | stats count as n_nolink dc(ue_id) as n_ue by run w
 | where n_ue>=2
+
+`comment("6. R2.4: per-UE 1 s aggregates built in SPL from the live index (as the forwarder would send them), then both rules on aggregates vs raw. Measured 14 Dec 2026 on the paper's host (| rest /services/search/jobs, runDuration): aggregation 1.215 s (342,169 events -> 2,400); flood 0.725 s raw (47,140 events) vs 0.181-0.187 s aggregates (180); jamming 0.303 s raw (41,557) vs 0.167-0.184 s aggregates (2,400). Same alarms: 10 flooded UEs (window 12) and 5 jammer runs (windows 3,5,3,3,7).")`
+index=siem_live source=kpimon_live run=live_*
+| eval w=floor(t_ms/1000), low=if(metric_type="serving" AND sinr_db<-12,1,0), srv=if(metric_type="serving",cell,null())
+| stats avg(pdcp_thr_kbps) as thr_kbps sum(low) as n_low latest(srv) as cell by run ue_id w
+| eval _time=w
+| collect index=summary source=agg1s_live
+
+index=summary source=agg1s_live thr_kbps=* | eval w=tonumber(w) | sort 0 run ue_id w | eval hi=if(thr_kbps>4812.16,1,0) | streamstats window=3 sum(hi) as nhi by run ue_id | where nhi=3 AND w>=12 | stats min(w) as siem_w by run ue_id
+
+index=summary source=agg1s_live | eval w=tonumber(w) | stats sum(n_low) as nlow by run w | sort 0 run w | eval hit=if(nlow>=11,1,0) | streamstats window=3 sum(hit) as nh by run | where nh=3 | stats min(w) as siem_w by run
+
+| rest /services/search/jobs splunk_server=local count=0 | where like(eventSearch,"%agg1s_live%") OR like(eventSearch,"%kpimon_live%") | table published eventSearch runDuration eventCount resultCount
