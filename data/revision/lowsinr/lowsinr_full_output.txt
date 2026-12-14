@@ -1,0 +1,169 @@
+[columns] serving 'L3 serving SINR'; 8 neighbour SINR columns ['L3 neigh SINR 1', 'L3 neigh SINR 2']...
+[units check] serving median 10.5 dB, best neighbour median 16.6 dB
+  base   ctrl  r1 : 10 UEs, 2990 reports, 80 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r10: 10 UEs, 2990 reports, 22 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r11: 9 UEs, 2691 reports, 43 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r12: 10 UEs, 2990 reports, 58 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r13: 10 UEs, 2990 reports, 96 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r14: 10 UEs, 2990 reports, 32 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r15: 10 UEs, 2990 reports, 9 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r2 : 10 UEs, 2990 reports, 139 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r3 : 10 UEs, 2990 reports, 37 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r4 : 10 UEs, 2990 reports, 8 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r5 : 10 UEs, 2990 reports, 40 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r6 : 10 UEs, 2990 reports, 40 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r7 : 10 UEs, 2990 reports, 73 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r8 : 10 UEs, 2990 reports, 15 low SINR, max UEs without usable cell in a window 0
+  base   ctrl  r9 : 10 UEs, 2990 reports, 34 low SINR, max UEs without usable cell in a window 0
+  base   jam50 r10: 9 UEs, 2691 reports, 266 low SINR, max UEs without usable cell in a window 2
+  base   jam50 r11: 9 UEs, 2691 reports, 387 low SINR, max UEs without usable cell in a window 3
+  base   jam50 r12: 10 UEs, 2990 reports, 389 low SINR, max UEs without usable cell in a window 4
+  base   jam50 r13: 8 UEs, 2392 reports, 583 low SINR, max UEs without usable cell in a window 4
+  base   jam50 r14: 9 UEs, 2691 reports, 492 low SINR, max UEs without usable cell in a window 3
+  base   jam50 r15: 9 UEs, 2691 reports, 394 low SINR, max UEs without usable cell in a window 2
+  base   jam50 r6 : 8 UEs, 2392 reports, 379 low SINR, max UEs without usable cell in a window 3
+  base   jam50 r7 : 7 UEs, 2093 reports, 222 low SINR, max UEs without usable cell in a window 2
+  base   jam50 r8 : 9 UEs, 2691 reports, 342 low SINR, max UEs without usable cell in a window 4
+  base   jam50 r9 : 10 UEs, 2990 reports, 395 low SINR, max UEs without usable cell in a window 5
+  dense  ctrl  r1 : 30 UEs, 8970 reports, 282 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r10: 30 UEs, 8970 reports, 153 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r11: 30 UEs, 8970 reports, 162 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r12: 29 UEs, 8671 reports, 144 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r13: 30 UEs, 8970 reports, 186 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r14: 29 UEs, 8671 reports, 263 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r15: 29 UEs, 8671 reports, 200 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r2 : 30 UEs, 8970 reports, 284 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r3 : 30 UEs, 8970 reports, 121 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r4 : 30 UEs, 8970 reports, 80 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r5 : 28 UEs, 8372 reports, 159 low SINR, max UEs without usable cell in a window 1
+  dense  ctrl  r6 : 30 UEs, 8970 reports, 290 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r7 : 29 UEs, 8671 reports, 100 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r8 : 30 UEs, 8970 reports, 69 low SINR, max UEs without usable cell in a window 0
+  dense  ctrl  r9 : 30 UEs, 8970 reports, 250 low SINR, max UEs without usable cell in a window 0
+  dense  jam50 r10: 26 UEs, 7774 reports, 1165 low SINR, max UEs without usable cell in a window 5
+  dense  jam50 r11: 29 UEs, 8671 reports, 1691 low SINR, max UEs without usable cell in a window 7
+  dense  jam50 r12: 25 UEs, 7475 reports, 1308 low SINR, max UEs without usable cell in a window 9
+  dense  jam50 r13: 26 UEs, 7774 reports, 1201 low SINR, max UEs without usable cell in a window 7
+  dense  jam50 r14: 27 UEs, 8073 reports, 1149 low SINR, max UEs without usable cell in a window 5
+  dense  jam50 r15: 29 UEs, 8671 reports, 1387 low SINR, max UEs without usable cell in a window 7
+  dense  jam50 r6 : 26 UEs, 7774 reports, 1787 low SINR, max UEs without usable cell in a window 9
+  dense  jam50 r7 : 26 UEs, 7774 reports, 1220 low SINR, max UEs without usable cell in a window 8
+  dense  jam50 r8 : 28 UEs, 8372 reports, 1303 low SINR, max UEs without usable cell in a window 10
+  dense  jam50 r9 : 29 UEs, 8671 reports, 1262 low SINR, max UEs without usable cell in a window 6
+  sparse ctrl  r1 : 10 UEs, 2990 reports, 29 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r10: 10 UEs, 2990 reports, 12 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r11: 9 UEs, 2691 reports, 52 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r12: 10 UEs, 2990 reports, 49 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r13: 10 UEs, 2990 reports, 0 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r14: 10 UEs, 2990 reports, 81 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r15: 10 UEs, 2990 reports, 25 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r2 : 10 UEs, 2990 reports, 277 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r3 : 10 UEs, 2990 reports, 98 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r4 : 10 UEs, 2990 reports, 35 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r5 : 10 UEs, 2990 reports, 27 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r6 : 9 UEs, 2691 reports, 7 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r7 : 10 UEs, 2990 reports, 66 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r8 : 10 UEs, 2990 reports, 35 low SINR, max UEs without usable cell in a window 0
+  sparse ctrl  r9 : 10 UEs, 2990 reports, 51 low SINR, max UEs without usable cell in a window 0
+  sparse jam50 r10: 10 UEs, 2990 reports, 162 low SINR, max UEs without usable cell in a window 2
+  sparse jam50 r11: 9 UEs, 2691 reports, 350 low SINR, max UEs without usable cell in a window 3
+  sparse jam50 r12: 10 UEs, 2990 reports, 377 low SINR, max UEs without usable cell in a window 3
+  sparse jam50 r13: 9 UEs, 2691 reports, 407 low SINR, max UEs without usable cell in a window 5
+  sparse jam50 r14: 9 UEs, 2691 reports, 494 low SINR, max UEs without usable cell in a window 2
+  sparse jam50 r15: 10 UEs, 2990 reports, 239 low SINR, max UEs without usable cell in a window 3
+  sparse jam50 r6 : 8 UEs, 2392 reports, 314 low SINR, max UEs without usable cell in a window 2
+  sparse jam50 r7 : 9 UEs, 2691 reports, 183 low SINR, max UEs without usable cell in a window 3
+  sparse jam50 r8 : 10 UEs, 2990 reports, 444 low SINR, max UEs without usable cell in a window 4
+  sparse jam50 r9 : 10 UEs, 2990 reports, 233 low SINR, max UEs without usable cell in a window 1
+  vsparse ctrl  r1 : 10 UEs, 2990 reports, 79 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r10: 10 UEs, 2990 reports, 107 low SINR, max UEs without usable cell in a window 1
+  vsparse ctrl  r11: 9 UEs, 2691 reports, 200 low SINR, max UEs without usable cell in a window 1
+  vsparse ctrl  r12: 10 UEs, 2990 reports, 128 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r13: 10 UEs, 2990 reports, 34 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r14: 10 UEs, 2990 reports, 427 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r15: 10 UEs, 2990 reports, 67 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r2 : 9 UEs, 2691 reports, 239 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r3 : 10 UEs, 2990 reports, 206 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r4 : 10 UEs, 2990 reports, 68 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r5 : 9 UEs, 2691 reports, 95 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r6 : 9 UEs, 2691 reports, 95 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r7 : 10 UEs, 2990 reports, 88 low SINR, max UEs without usable cell in a window 1
+  vsparse ctrl  r8 : 9 UEs, 2691 reports, 61 low SINR, max UEs without usable cell in a window 0
+  vsparse ctrl  r9 : 10 UEs, 2990 reports, 80 low SINR, max UEs without usable cell in a window 0
+  vsparse jam50 r10: 9 UEs, 2691 reports, 449 low SINR, max UEs without usable cell in a window 5
+  vsparse jam50 r11: 7 UEs, 2093 reports, 471 low SINR, max UEs without usable cell in a window 4
+  vsparse jam50 r12: 9 UEs, 2691 reports, 658 low SINR, max UEs without usable cell in a window 5
+  vsparse jam50 r13: 8 UEs, 2392 reports, 555 low SINR, max UEs without usable cell in a window 4
+  vsparse jam50 r14: 9 UEs, 2691 reports, 861 low SINR, max UEs without usable cell in a window 6
+  vsparse jam50 r15: 8 UEs, 2392 reports, 519 low SINR, max UEs without usable cell in a window 5
+  vsparse jam50 r6 : 8 UEs, 2392 reports, 566 low SINR, max UEs without usable cell in a window 6
+  vsparse jam50 r7 : 9 UEs, 2691 reports, 595 low SINR, max UEs without usable cell in a window 7
+  vsparse jam50 r8 : 8 UEs, 2392 reports, 832 low SINR, max UEs without usable cell in a window 7
+  vsparse jam50 r9 : 10 UEs, 2990 reports, 771 low SINR, max UEs without usable cell in a window 7
+
+=== jammer-free controls: how much low SINR the deployment itself produces ===
+         runs  ues  reports   low  low_goodnb  max_ue_nocell  low_%  low_with_usable_nb_%
+dep                                                                                      
+base       15   10    44551   726         726              0   1.63                 100.0
+dense      15   30   132756  2743        2742              1   2.07                 100.0
+sparse     15   10    44252   844         844              0   1.91                 100.0
+vsparse    15   10    43355  1974        1969              1   4.55                  99.7
+
+=== k = 1 s: alarms on test runs (seeds 6-15). ctrl = false alarms, jam50 = detections ===
+cond                                 ctrl                 jam50
+rule dep    fit  N                                             
+R0   base   base 19   0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     dense  base 19   5/10 [ 18.7, 81.3]%  10/10 [ 69.2,100.0]%
+            own  32   0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 19   0/10 [  0.0, 30.8]%   8/10 [ 44.4, 97.5]%
+            own  21   0/10 [  0.0, 30.8]%   7/10 [ 34.8, 93.3]%
+R1   base   base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     dense  base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  2    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+R2   base   base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     dense  base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 1    0/10 [  0.0, 30.8]%   9/10 [ 55.5, 99.7]%
+            own  1    0/10 [  0.0, 30.8]%   9/10 [ 55.5, 99.7]%
+
+=== k = 3 s: alarms on test runs (seeds 6-15). ctrl = false alarms, jam50 = detections ===
+cond                                 ctrl                 jam50
+rule dep    fit  N                                             
+R0   base   base 8    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     dense  base 8    9/10 [ 55.5, 99.7]%  10/10 [ 69.2,100.0]%
+            own  17   0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 8    0/10 [  0.0, 30.8]%   9/10 [ 55.5, 99.7]%
+            own  20   0/10 [  0.0, 30.8]%   2/10 [  2.5, 55.6]%
+R1   base   base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     dense  base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+R2   base   base 1    0/10 [  0.0, 30.8]%   9/10 [ 55.5, 99.7]%
+     dense  base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 1    0/10 [  0.0, 30.8]%   6/10 [ 26.2, 87.8]%
+            own  1    0/10 [  0.0, 30.8]%   6/10 [ 26.2, 87.8]%
+
+=== k = 10 s: alarms on test runs (seeds 6-15). ctrl = false alarms, jam50 = detections ===
+cond                                 ctrl                 jam50
+rule dep    fit  N                                             
+R0   base   base 2    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     dense  base 2    5/10 [ 18.7, 81.3]%  10/10 [ 69.2,100.0]%
+            own  6    1/10 [  0.3, 44.5]%  10/10 [ 69.2,100.0]%
+     sparse base 2    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  10   0/10 [  0.0, 30.8]%   2/10 [  2.5, 55.6]%
+R1   base   base 1    0/10 [  0.0, 30.8]%   8/10 [ 44.4, 97.5]%
+     dense  base 1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+            own  1    0/10 [  0.0, 30.8]%  10/10 [ 69.2,100.0]%
+     sparse base 1    0/10 [  0.0, 30.8]%   6/10 [ 26.2, 87.8]%
+            own  1    0/10 [  0.0, 30.8]%   6/10 [ 26.2, 87.8]%
+R2   base   base 1    0/10 [  0.0, 30.8]%   0/10 [  0.0, 30.8]%
+     dense  base 1    0/10 [  0.0, 30.8]%   9/10 [ 55.5, 99.7]%
+            own  1    0/10 [  0.0, 30.8]%   9/10 [ 55.5, 99.7]%
+     sparse base 1    0/10 [  0.0, 30.8]%   1/10 [  0.3, 44.5]%
+            own  1    0/10 [  0.0, 30.8]%   1/10 [  0.3, 44.5]%
+
+written lowsinr_full_results.csv, lowsinr_full_runs.csv, lowsinr_full_windows.csv in /mnt/c/Users/steve/NS-oran/review_2026/exp_lowsinr
