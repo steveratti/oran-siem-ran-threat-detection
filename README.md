@@ -164,7 +164,7 @@ For the raw simulation data, please cite the Zenodo record:
 | Multi-link jamming rules R0/R1/R2, non-malicious low SINR (blockage, outage, coverage hole), second jammer position (R1.4) | `analysis/jam_multilink_eval.py <jammer runs>` | `data/revision/jam_multilink_output.txt`, `data/revision/jam_detect_output.txt` |
 | Attribution robustness: missing / stale (delayed) IMSI-IP bindings, split floods, flood from a trusted address, policies P0/P1 (R1.2, R2.5) | `analysis/xcorr_robust.py` (run next to the unzipped `data/xcorr_*.csv`) | `data/revision/xcorr_robust_output.txt` |
 | Simulated (not injected) non-malicious low SINR (R1.4): `scenario_anomaly_ue`, flood off, four deployments (paper ISD 200 m / sparse 400 m / very sparse 600 m / dense 30 UEs), 15 jammer-free + 10 jammer (50 dBm) runs of 30 s each, rules R0/R1/R2 | `analysis/lowsinr_campaign.sh full` (runs + evaluation), `analysis/lowsinr_from_windows.py` | `data/revision/lowsinr/` (per-window counts, per-run summary, results) |
-| Raw reports vs 1 s aggregates vs alerts: volume and equivalence of the alarms (R2.4) | `analysis/forwarding_options.py` | printed |
+| Raw reports vs 1 s aggregates vs alerts: volume and equivalence of the alarms (R2.4); search cost of both rules on raw reports vs 1 s aggregates in Splunk (live index: 0.73 / 0.30 s raw vs 0.18 / 0.18 s aggregates, same alarms) | `analysis/forwarding_options.py`; SPL section 6 of `spl/revision_live_and_multilink.spl` | printed; run times in the SPL file |
 | Figures of the revision (live campaign, multi-link rules) | `analysis/make_revision_figures.py` (usage in its header) | - |
 
 ### Live campaign
